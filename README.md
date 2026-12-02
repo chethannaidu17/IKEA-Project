@@ -1,0 +1,2 @@
+# IKEA-Project
+IKEA Customer Analytics and RFM Segmentation
