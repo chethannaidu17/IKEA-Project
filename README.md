@@ -38,12 +38,12 @@ Online Retail II, UCI Machine Learning Repository, donated by Daqing Chen. A rea
 5. DAX	Measures for customer counts, revenue totals, and average customer value.
 
 # Core Concepts Demonstrated
-RFM Analysis — scoring customers on Recency, Frequency, and Monetary value to quantify customer worth on a comparable scale
-Customer Segmentation — translating raw RFM scores into business meaningful groups (Champions, Loyal, At Risk, New, Needs Attention, Lost)
-Churn Definition and Flagging — applying a fixed inactivity threshold to identify customers at risk of lapsing
-Data Quality Handling — resolving mixed date formats, invalid type conversions, and duplicate detection using SQL window functions
-Dimensional Modeling for BI — structuring a single unified table so multiple report pages can share one clean source without manual relationships
-Interactive BI Design — slicers, bookmark based toggles, and a multi page navigation structure inside Power BI
+1.RFM Analysis — scoring customers on Recency, Frequency, and Monetary value to quantify customer worth on a comparable scale
+2.Customer Segmentation — translating raw RFM scores into business meaningful groups (Champions, Loyal, At Risk, New, Needs Attention, Lost)
+3.Churn Definition and Flagging — applying a fixed inactivity threshold to identify customers at risk of lapsing
+4.Data Quality Handling — resolving mixed date formats, invalid type conversions, and duplicate detection using SQL window functions
+5.Dimensional Modeling for BI — structuring a single unified table so multiple report pages can share one clean source without manual relationships
+6.Interactive BI Design — slicers, bookmark based toggles, and a multi page navigation structure inside Power BI
 
 # Dashboard Structure
 Page 1 — Home: project title, navigation to the two report pages, and a glossary defining Recency, Frequency, Monetary, and Churned %.
